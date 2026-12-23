@@ -402,11 +402,11 @@ nav a:hover {
 }
 
 .friendship-feature {
-    grid-column: 1 / -1;
+    grid-column: 2 / 4;
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 22px;
-    align-items: stretch;
+    align-items: start;
 }
 
 .friendship-feature .gallery-item {
