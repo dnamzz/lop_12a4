@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-
 /* RESET */
 * {
     margin: 0;
@@ -403,6 +401,46 @@ nav a:hover {
     object-fit: contain;
 }
 
+.friendship-feature {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.friendship-feature .gallery-item {
+    height: 100%;
+}
+
+.memory-video-card {
+    background: #eff7ff;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.memory-video-card .gallery-video {
+    width: 100%;
+    height: 240px;
+    display: block;
+    background: #000;
+    object-fit: contain;
+}
+
+.memory-video-card .video-caption {
+    text-align: center;
+    color: #145b9a;
+    font-weight: bold;
+    padding: 14px;
+}
+
+@media (max-width: 600px) {
+    .friendship-feature {
+        grid-column: auto;
+        grid-template-columns: 1fr;
+    }
+}
+
 /* ENDING */
 .ending {
     text-align: center;
@@ -543,8 +581,6 @@ footer p {
         font-size: 12px;
     }
 }
-=======
-
 /* RESET */
 * {
     margin: 0;
@@ -1092,4 +1128,3 @@ footer p {
         font-size: 12px;
     }
 }
->>>>>>> a317310 (Add class memory video)
